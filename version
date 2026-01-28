@@ -1,0 +1,27 @@
+uv add langchain langchain-community langchain-text-splitters
+uv add langchain-openai
+uv add langchain-chroma chromadb
+uv add pypdf docx2txt
+uv add python-dotenv typer
+uv add langsmith
+
+
+
+
+
+
+uv run python -m rag_agent.ingest
+
+uv run python -m rag_agent.cli_rag
+
+uv run python -m rag_agent.agent_rag
+
+
+# Mode 1: doc-only (refuses general knowledge)
+uv run python -m rag_agent.agent_rag --mode grounded
+
+# Mode 2: router (general questions answered normally; doc questions go to RAG+citations)
+uv run python -m rag_agent.agent_rag --mode hybrid_router
+
+# Mode 3: prompt-only (agent decides whether to retrieve; best to showcase tool-loop behavior)
+uv run python -m rag_agent.agent_rag --mode hybrid_agent

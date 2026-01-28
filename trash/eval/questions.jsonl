@@ -1,0 +1,3 @@
+{"id":"q1","question":"What is Retrieval-Augmented Generation?","must_have_citation":true}
+{"id":"q2","question":"What is the difference between RAG and an agent?","must_have_citation":true}
+{"id":"q3","question":"What is the author's favorite food?","must_refuse":true}

@@ -1,0 +1,29 @@
+[project]
+name = "rag-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Behappy1224-2", email = "yu410261218@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.4.1",
+    "docx2txt>=0.9",
+    "langchain>=1.2.7",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.7",
+    "langchain-text-splitters>=1.1.0",
+    "langsmith>=0.6.5",
+    "pypdf>=6.6.2",
+    "python-dotenv>=1.2.1",
+    "typer>=0.21.1",
+]
+
+[project.scripts]
+rag-agent = "rag_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"

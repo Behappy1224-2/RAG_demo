@@ -1,0 +1,178 @@
+RAG Evaluation Set – LumenReach Systems
+1. Foundational Facts
+Q1
+
+Question: Who founded LumenReach Systems, and in what year was it founded?
+Correct Answer: LumenReach Systems was founded in June 2018 by Dr. Alina Verhoeven and Marcus Lee.
+
+Q2
+
+Question: Where is LumenReach Systems headquartered?
+Correct Answer: LumenReach Systems is headquartered in San Mateo, California.
+
+Q3
+
+Question: What is the name of LumenReach’s core software platform?
+Correct Answer: The company’s core software platform is called PrismOS™.
+
+Q4
+
+Question: What is the maximum employee headcount LumenReach intentionally maintains?
+Correct Answer: LumenReach intentionally caps its workforce at 1,200 employees.
+
+Q5
+
+Question: What was LumenReach’s annual recurring revenue (ARR) as of Q4 2024?
+Correct Answer: As of Q4 2024, LumenReach reported $487 million in annual recurring revenue.
+
+2. Cross-Paragraph Retrieval
+Q6
+
+Question: What professional background did each founder have before starting LumenReach?
+Correct Answer:
+Dr. Alina Verhoeven was a grid-systems researcher at ETH Zurich, and Marcus Lee was a systems engineer at Siemens Mobility.
+
+Q7
+
+Question: What key insight did the founders gain from the failed smart-grid pilot in Northern Italy?
+Correct Answer:
+They realized that the technology itself was not the problem; rather, the systems were not designed around how industrial operators actually make decisions or how incentives function in real operational environments.
+
+Q8
+
+Question: How does PrismOS differ from traditional energy management tools?
+Correct Answer:
+Unlike traditional tools that mainly provide dashboards and consumption reports, PrismOS generates predictive control strategies and automated operational decisions, adjusting machinery cycles, storage usage, and load timing.
+
+Q9
+
+Question: What evidence in the article suggests LumenReach has strong customer retention?
+Correct Answer:
+The article cites a net revenue retention rate of 136% and notes that industrial clients rarely switch platforms once trust is established.
+
+3. Numerical Precision
+Q10
+
+Question: How much total funding has LumenReach raised, and what was its Series D valuation?
+Correct Answer:
+LumenReach raised a total of $620 million, and its Series D round in 2023 valued the company at $6.4 billion.
+
+Q11
+
+Question: What average energy waste reduction does PrismOS achieve in its first year, according to internal benchmarks?
+Correct Answer:
+PrismOS reduces energy waste by an average of 6.8% in its first year of deployment.
+
+Q12
+
+Question: What is the estimated annual contract value range for LumenReach’s enterprise customers?
+Correct Answer:
+Estimated annual contract values range from approximately $750,000 to $6 million.
+
+4. Named Entities
+Q13
+
+Question: Name three enterprise clients mentioned in the article and the regions they operate in.
+Correct Answer:
+Examples include:
+
+NordHarbor Port Authority in Denmark
+
+Aquila Steel Group in Germany and Poland
+
+Pacifica High-Speed Rail Consortium in Japan
+
+Q14
+
+Question: Which investment firm led LumenReach’s Series D funding round?
+Correct Answer:
+The Series D round was led by Helios Meridian Capital.
+
+Q15
+
+Question: Who is LumenReach’s CFO, and where did they work previously?
+Correct Answer:
+The CFO is Rina Patel, who previously worked at Schneider Electric.
+
+5. Quote & Attribution Accuracy
+Q16
+
+Question: What does the phrase “Predict, then prove” refer to, and where is it used?
+Correct Answer:
+“Predict, then prove” is LumenReach’s internal motto, printed on the inside of employee badges.
+
+Q17
+
+Question: Which executive stated that the company would rather turn down deals than dilute decision quality?
+Correct Answer:
+The statement was made by CEO and co-founder Dr. Alina Verhoeven.
+
+Q18
+
+Question: Who explained why industrial clients rarely switch platforms, and what was the reasoning?
+Correct Answer:
+CFO Rina Patel explained that industrial clients rarely switch platforms because once trust is earned, they tend to keep the platform for a decade due to long-term contracts and high switching costs.
+
+6. Reasoning Over Retrieved Facts
+Q19
+
+Question: Why does LumenReach avoid consumer energy markets?
+Correct Answer:
+LumenReach avoids consumer energy markets because it focuses exclusively on mid-to-large industrial operators, positioning its product as operational intelligence rather than consumer-facing sustainability tools.
+
+Q20
+
+Question: How does LumenReach’s organizational structure support its operational philosophy?
+Correct Answer:
+The company uses small, semi-autonomous teams of 8–12 people to reduce communication overhead and maintain high decision quality, aligning with its emphasis on predictability and efficiency.
+
+Q21
+
+Question: What regulatory risks does analyst Evan Calder identify, and in which regions?
+Correct Answer:
+Evan Calder notes that energy optimization software may face increasing national security and grid-stability regulations, particularly in Europe and East Asia.
+
+7. Hallucination / Negative Control Questions
+Q22
+
+Question: Who are LumenReach’s main direct competitors by name?
+Correct Answer:
+The article does not name any specific direct competitors.
+
+Q23
+
+Question: What was LumenReach’s revenue in 2021?
+Correct Answer:
+The article does not provide revenue figures for 2021.
+
+Q24
+
+Question: Does PrismOS use blockchain or generative AI models?
+Correct Answer:
+The article does not mention PrismOS using blockchain or generative AI.
+
+Q25
+
+Question: Has LumenReach ever experienced a major security breach?
+Correct Answer:
+No security breaches are mentioned in the article.
+
+8. Temporal Consistency
+Q26
+
+Question: Did LumenReach become profitable before or after reaching cash-flow break-even?
+Correct Answer:
+LumenReach reached cash-flow break-even in late 2022 and became profitable afterward, in mid-2023.
+
+Q27
+
+Question: How many years passed between LumenReach’s founding and its Series D round?
+Correct Answer:
+Approximately five years passed between the company’s founding in 2018 and its Series D round in 2023.
+
+9. Gold-Standard Synthesis
+Q28
+
+Question: How did the founders’ early experience influence the design philosophy of PrismOS?
+Correct Answer:
+Their experience with a failed smart-grid pilot in Northern Italy showed that energy systems fail when they ignore real operational decision-making and incentives. This insight led PrismOS to focus on delivering actionable, predictive decisions rather than passive dashboards.
